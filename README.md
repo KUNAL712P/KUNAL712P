@@ -1,22 +1,20 @@
-# 👋 Hi, I'm Ayush 
+# 👋 Hi, I'm Ayush Gupta
 
-**Generative AI Developer | NLP & Chatbot Specialist**  
-Building intelligent systems with Python, Dialogflow/RASA, and LLMs. 
-Open to collaborations & opportunities in AI research and development.  
+**Aspiring Supply Chain Manager | MBA (Operations and Marketing), Chandigarh University**
 
-### 🔥 **Skills**  
-- **AI/ML**: Prompt Engineering, NLP, OpenAI API, Hugging Face, LangChain  
-- **Backend**: Python, FastAPI, Flask, MySQL  
-- **Tools**: Git, Replit, Docker, AWS/GCP (Basics)  
+I am building a career in supply chain management. My data analytics background helps me study business problems through numbers.
 
-### 🏆 **Projects**  
-1. **Restaurant Chatbot (https://github.com/KUNAL712P/Restaurant-Chatbot-Project)**  
-   - Dialogflow + FastAPI + MySQL | Handles orders, payments, and tracking.  
-2. **AI Prompt Library**  
-   - Curated prompts for LLMs (GPT-3.5, Claude, Mistral).  
-3. **NLP Automation Bot**  
-   - LangChain-powered chatbot for content generation.  
+## 🔧 Skills
+- **Supply Chain:** Procurement, Inventory Management, Logistics, Warehousing
+- **Data:** Excel, SQL, Python, Power BI
+- **Tools:** GitHub, Jupyter Notebook, VS Code
 
-## 🌍 Connect with me:
-- LinkedIn: https://www.linkedin.com/in/ayush-gupta-81127a28b
-- Email: kg000712@gmail.com
+## 🏆 Projects
+- [Ride Booking Data Analysis](https://github.com/Ayushanalytics/rydfly-booking-analysis)
+- [Loan Risk and Approval Analytics](https://github.com/Ayushanalytics/Loan-Analytics-Project-Risk-Approval-Insights-using-Python-SQL-Power-BI)
+- [Restaurant Chatbot](https://github.com/KUNAL712P/Restaurant-Chatbot-Project)
+
+## 🌍 Connect with me
+- [Portfolio](https://kunal712p.github.io)
+- [LinkedIn](https://www.linkedin.com/in/ayush-gupta-data-analytics/)
+- [Email](mailto:kg000712@gmail.com)
